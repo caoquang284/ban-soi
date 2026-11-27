@@ -228,7 +228,7 @@ export default function Page() {
           </h1>
           <p className="mt-5 max-w-xl text-[15px] leading-relaxed text-ink-2">
             Thả toàn bộ ảnh gốc của một buổi chụp lên bàn. Máy chấm từng tấm, khoanh đỏ những tấm nên giữ và gạch chéo những tấm
-            nhiều khả năng bị lỗi. Bạn lướt lại, sửa chỗ máy chấm sai, rồi tải những tấm giữ lại về để gửi khách.
+            nhiều khả năng bị lỗi. Bạn lướt lại, bấm vào tấm nào máy đánh giá chưa đúng để đổi lại Giữ hoặc Loại, rồi tải những tấm giữ lại về để gửi khách.
           </p>
         </div>
         <ModelCard model={model} />
