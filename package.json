@@ -1,0 +1,29 @@
+{
+  "name": "ban-soi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bàn Soi - ứng dụng lọc ảnh lỗi trước khi gửi ảnh gốc cho khách, mô hình chạy ngay trong trình duyệt",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "npx serve out"
+  },
+  "dependencies": {
+    "@fontsource-variable/fraunces": "5.3.0",
+    "@fontsource/be-vietnam-pro": "5.3.0",
+    "@fontsource/ibm-plex-mono": "5.3.0",
+    "@tensorflow/tfjs": "4.22.0",
+    "jszip": "3.10.2",
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "22.20.7",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "tailwindcss": "4.3.5",
+    "typescript": "5.9.3"
+  }
+}
