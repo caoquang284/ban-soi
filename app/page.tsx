@@ -414,7 +414,7 @@ export default function Page() {
       <footer className="mx-auto max-w-6xl border-t border-line px-5 py-8 text-xs leading-relaxed text-ink-3 sm:px-8">
         <div className="flex flex-col justify-between gap-3 sm:flex-row">
           <p className="max-w-xl">
-            Mô hình: mạng MLP trên đặc trưng EfficientNet-B0, huấn luyện trên 49.998 ảnh của bộ dữ liệu AVA. Máy chỉ đưa ra gợi ý dựa
+            Mô hình: mạng MLP trên đặc trưng EfficientNet-B0, xây dựng từ 49.998 ảnh của bộ dữ liệu AVA (34.998 ảnh huấn luyện, 7.500 ảnh kiểm định, 7.500 ảnh kiểm tra). Máy chỉ đưa ra gợi ý dựa
             trên thẩm mỹ chung; quyết định cuối cùng vẫn là của người chụp.
           </p>
           <p className="font-mono">Đồ án Khoa học dữ liệu ứng dụng · 2026</p>
